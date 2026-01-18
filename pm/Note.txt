@@ -1,0 +1,12 @@
+npm package: js libraries
+package manager:
+npm: node package manager
+default - automatic installed by node installation
+adv: huge ecosystem, improvement, mostly used
+disadvantages: slower, large node_modules
+
+yarn: (created by meta/facebook)
+adv: parallelization(faster), workspace, monorepo
+
+pnpm: disk space save, speed install, content addressable store, faster , symlink
+
